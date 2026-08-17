@@ -1,7 +1,16 @@
 :root{
     --pixel_size: 1500px;
     --fadeH: calc(var(--pixel_size)/150*28);
-    --pixel_fix: 10px
+    --pixel_fix: 10px;
+
+    --a: 37;
+    --b: 13;
+    --c: calc(var(--a) * var(--b));
+    --d: calc((var(--c) - 4)/3);
+    --e: calc((var(--d) + 3)* 1.5);
+    --f: calc(var(--e) - (var(--a)*6));
+    --g: calc(var(--f) - 8 - var(--b) );
+    --size: calc(var(--g) * 1px);
 }
 
 .about-back{
@@ -61,6 +70,17 @@
     width: 100%;
     max-width: 550px;
     grid-area: img;
+}
+
+#current-info{
+    overflow: hidden;
+    color: #e6e6e6;
+    font-size: 24px;
+    max-width: 600px;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 20px;
+    float: left;
 }
 
 @media (max-width:850px) {
